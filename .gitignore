@@ -1,0 +1,6 @@
+.azurite/
+node_modules/
+*.zip
+.vscode/
+local.settings.json
+output.json

@@ -1,0 +1,12 @@
+version: "3.8"
+services:
+  localstack:
+    image: localstack/localstack
+    ports:
+      - "4566:4566"
+    environment:
+      - SERVICES=s3,lambda,dynamodb
+      - DEFAULT_REGION=eu-west-1
+      - DEBUG=1
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
